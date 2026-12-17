@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apk": "https://raw.githubusercontent.com/anamemomt68-cyber/cutlab-ideas/main/releases/CUTLAB-1.2.apk",
-  "notes": ["تصليح: التطبيق كان بيقفل أول ما يفتح", "التطبيق بقى بيقولك لو حطيت مفتاح فيسبوك بدل مفتاح إنستجرام"]
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apk": "https://raw.githubusercontent.com/anamemomt68-cyber/cutlab-ideas/main/releases/CUTLAB-1.3.apk",
+  "notes": ["التطبيق بقى بيقبل مفاتيح «Unified login» اللي بتبدأ بـ EAA"]
 }
