@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apk": "https://raw.githubusercontent.com/anamemomt68-cyber/cutlab-ideas/main/releases/CUTLAB-1.0.apk",
-  "notes": ["التطبيق بقى بيقولك لو حطيت مفتاح فيسبوك بدل مفتاح إنستجرام"]
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apk": "https://raw.githubusercontent.com/anamemomt68-cyber/cutlab-ideas/main/releases/CUTLAB-1.2.apk",
+  "notes": ["تصليح: التطبيق كان بيقفل أول ما يفتح", "التطبيق بقى بيقولك لو حطيت مفتاح فيسبوك بدل مفتاح إنستجرام"]
 }
