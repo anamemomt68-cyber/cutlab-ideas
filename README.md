@@ -26,3 +26,14 @@ New ideas are added every week. The app shows the ones it has not seen before as
   - `tags`, and `added`: the date the idea was added.
 
 Before every push, run `python3 validate.py`.
+
+## templates.json
+
+Message templates shown in CUTLAB (comment replies, client messages, payment reminders). The app downloads them from:
+https://raw.githubusercontent.com/anamemomt68-cyber/cutlab-ideas/main/templates.json
+
+Words inside `{}` are filled in by the app or asked for before sending.
+
+## update.json (app updates)
+
+When a new CUTLAB version is released, its APK goes in `releases/` and `update.json` gets the new `versionCode`. The app checks this file and offers the update.

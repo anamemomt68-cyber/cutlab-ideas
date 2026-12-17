@@ -31,6 +31,14 @@ for i in d["ideas"]:
         for kw in t.get("keywords", []):
             if kw.lower() in text:
                 errs.append(f"{i.get('id')}: repeats a topic already made: {t.get('topic')} ({kw})")
+tp = json.load(open("templates.json", encoding="utf-8"))
+groups = {g["id"] for g in tp["groups"]}; tids = set()
+for t in tp["templates"]:
+    if t.get("id") in tids: errs.append(f"{t.get('id')}: duplicate template id")
+    tids.add(t.get("id"))
+    if t.get("group") not in groups: errs.append(f"{t.get('id')}: unknown template group")
+    if not t.get("title") or not t.get("text"): errs.append(f"{t.get('id')}: template needs title and text")
+print(f"{len(tp['templates'])} templates")
 print(f"{len(d['ideas'])} ideas, {len(done)} done topics, {len(errs)} problems")
 for e in errs: print(" -", e)
 sys.exit(1 if errs else 0)
