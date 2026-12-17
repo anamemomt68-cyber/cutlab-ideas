@@ -24,6 +24,13 @@ for i in d["ideas"]:
         errs.append(f"{iid}: beats must start at 00:00, rise, and end before length")
     if i.get("cat") == "mystery" and not i.get("sources"):
         errs.append(f"{iid}: real stories need at least one source URL")
-print(f"{len(d['ideas'])} ideas, {len(errs)} problems")
+done = json.load(open("done.json", encoding="utf-8"))["done"]
+for i in d["ideas"]:
+    text = " ".join([i.get("title",""), i.get("sub",""), i.get("hook","")] + i.get("tags", [])).lower()
+    for t in done:
+        for kw in t.get("keywords", []):
+            if kw.lower() in text:
+                errs.append(f"{i.get('id')}: repeats a topic already made: {t.get('topic')} ({kw})")
+print(f"{len(d['ideas'])} ideas, {len(done)} done topics, {len(errs)} problems")
 for e in errs: print(" -", e)
 sys.exit(1 if errs else 0)

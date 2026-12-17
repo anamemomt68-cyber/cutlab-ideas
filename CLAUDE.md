@@ -17,7 +17,11 @@ This repo holds the idea bank for the CUTLAB Android app. The app downloads `ide
 
    Prefer ideas that fit these.
 3. **Get the facts right.** Every fact in a `mystery` idea (dates, numbers, names, what happened) must come from a source you checked. Put the source URLs in `sources`. If two sources disagree, use the cautious wording. Never present a theory as settled.
-4. **No repeats.** Read every existing `title` and `sub`. Do not repeat a story, technique or tool topic that is already in the file.
+4. **No repeats, ever.** The owner never wants an idea they have seen or made before.
+   - Read every existing `title` and `sub` in `ideas.json`, and do not repeat a story, technique or tool topic that is already there.
+   - Read `done.json`: these are topics the owner already made videos about. Never suggest any of them again, not even from a different angle.
+   - If a topic is close to one of these (the same event, the same technique, or the same tool demo), skip it.
+   - `validate.py` blocks any idea whose title, sub, hook or tags contain a keyword from `done.json`. Do not get around it by rewording.
 5. **IDs and dates:**
    - Continue each category's numbering: `mys-`, `mon-`, `ani-`, `ai-`, `bts-` followed by 3 digits.
    - Never change or reuse an existing `id`.
