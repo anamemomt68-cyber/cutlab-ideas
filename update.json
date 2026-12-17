@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apk": "https://raw.githubusercontent.com/anamemomt68-cyber/cutlab-ideas/main/releases/CUTLAB-1.3.apk",
-  "notes": ["التطبيق بقى بيقبل مفاتيح «Unified login» اللي بتبدأ بـ EAA"]
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apk": "https://raw.githubusercontent.com/anamemomt68-cyber/cutlab-ideas/main/releases/CUTLAB-1.4.apk",
+  "notes": ["الربط بمفتاح Unified login: بيدوّر على حساب إنستجرام في أماكن أكتر، ولو ملقاهوش تقدر تكتب رقم الحساب بإيدك"]
 }
