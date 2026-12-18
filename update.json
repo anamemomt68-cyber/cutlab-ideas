@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "https://raw.githubusercontent.com/anamemomt68-cyber/cutlab-ideas/main/releases/CUTLAB-1.5.apk",
-  "notes": ["تصليح: الكيبورد مكانش بيفتح، واللي بتكتبه كان بيتمسح"]
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "https://raw.githubusercontent.com/anamemomt68-cyber/cutlab-ideas/main/releases/CUTLAB-1.6.apk",
+  "notes": ["جديد: «صيد العملا» في تبويب العملا", "دوّر على محلات في أي منطقة، أو شاركها من خرايط جوجل وإنستجرام", "درجة «محتاج مونتير» لكل حساب، ورسالة عرض جاهزة، وتذكير بالمتابعة", "زرار «ابعت لكلود» بيجهّز القايمة بالأرقام"]
 }
